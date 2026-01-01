@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+     <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    
+   <header class="header">
+    <nav>
+     <div class="menu-toggle">
+       <ion-icon name="menu-outline" class="open"></ion-icon>
+       <ion-icon name="close-outline" class="close"></ion-icon>
+     </div>
+
+       <div class="navi">
+          
+            <ul class="navigation" id="navMenu">
+                <li><a href="#home">HOME</a></li>
+                 <li><a href="#about">ABOUT</a></li>
+                  <li><a href="#hobby">HOBBY</a></li>
+                   <li><a href="#skills">SKILLS</a></li>
+                    <li><a href="#Achievements">ACHIEVEMENTS</a></li>
+                     <li><a href="#projects">PROJECTS</a></li>
+                      <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+     </nav>
+    </header>
+
+    <section id="home" class="home">
+    <div class="content">
+        <div class="image">
+             <img src="pic/bg.jpg" class="boy">
+        </div>
+
+        <div class="text">
+             <h3>Hi my name is <span>Nathaniel,</span></h3>
+             <h1>Aspriring to be <span>W</span>EB <span>D</span>EVELOPER</h1>
+             <h3>From San Miguel Alaminos, Laguna.</h3>
+        </div >
+
+        <div class="icon">
+             <a href="https://www.facebook.com/nathaniel.de.guzman.137282"><ion-icon name="logo-facebook"></ion-icon></a>
+             <a href="https://www.instagram.com/ww_niel/"><ion-icon name="logo-instagram"></ion-icon></a>
+             <a href="https://github.com/ndeguzman884-creator"><ion-icon name="logo-github"></ion-icon></a>
+
+        </div>
+    </div>
+    </section>
+
+     <section id="about" class="about">
+        <div class="text2">
+             <h1><span><b>ABOUT ME</b></span></h1><br>
+             <p>Hi my name is <span>Nathaniel</span> M. De Guzman aspiring to be <span>W</span>eb <span>D</span>eveloper, 
+                and I'm from brgy San. Miguel Alaminos, Laguna. </p>
+                <p>I am a motivated and responsible person who enjoys learning new things and improving my skills. 
+                    I like working both independently and with others, 
+                    especially when teamwork helps achieve better results.
+                     I consider myself patient, adaptable, and always willing to learn from feedback. In my free time, 
+                    I enjoy playing basketball, billiards, and chess that help me relax and grow.</p>
+        </div>
+     </section>
+
+     <section id="hobby" class="hobby">
+          <div class="text3">
+          <h1><span><b>HOBBY</b></span></h1><br>
+          <p>One of my hobbies is learning and exploring new skills that help me grow as a person. 
+               I enjoy spending my free time practicing and improving because it gives me a sense of accomplishment. This hobby allows me 
+               to relax while also being productive. Through this, I develop patience, creativity, and discipline.</p>
+     </section>
+
+     <section id="skills" class="skills">
+          <div class="text4">
+               <h1><span><b>SKILLS</b></span></h1><br>
+                    <ol class="myskills">
+                     <li>Communication skills</li>
+                     <li>Problem Solving</li> 
+                     <li>Fast Learner</li>
+                    <ol>
+          </div>
+     </section>
+
+     <section id="Achievements" class="Achieve">
+          <div class="text5">
+        <h1><span><b>ACHIEVEMENTS</b></span></h1><br>
+        <ul class="myach">
+            <li>Academic achiever Grade 11 & 12</li>
+            <li>Best in Work Immersion</li>
+            <li>Graduated under the General Academic Strand (GAS)</li>
+            <li>1st Place in Basketball League</li>
+        </ul>
+        </div>
+    </section>
+     
+    
+    <section id="projects" class="project">
+     <div class="text6">
+          <h1><span><b>PROJECTS</b></span></h1><br>
+        <h2>Project 1: <span>BASICS HTML</span></h2>
+        <p>This project is creating simple webpage using html.</p>
+        <br><h2>Project 2: <span>CERTIFICATION OF PYTHON ESSENTIALS 1</span></h2>
+        <p>This project is about learning basic python programming language.</p>
+       <br> <h2>Project 3: <span>MOS Excel 2019</span></h2>
+        <p>This project is about leraning how to use excel 2019.</p>
+        </div>
+    </section>
+    
+     <section id="contact" class="contact">
+     <div class="text7">
+        <h1><span><b>CONTACT ME</b></span></h1>
+        <p>Email: 0325-1199@laspu.edu.ph</p>
+        <p>Phone: 09774792806</p>
+        <P>Address: Brgy.San Miguel Alaminos, Laguna</P>
+     </div>
+    </section>
+     
+    <footer>
+       <center> <p>Nathaniel De Guzman 2025. All Rights Reserved. My Portfolio</p></center>    
+    </footer>
+
+    <script>
+          const menuToggle = document.querySelector('.menu-toggle');
+          const navMenu = document.getElementById('navMenu');
+          const openIcon = document.querySelector('.menu-toggle .open');
+          const closeIcon = document.querySelector('.menu-toggle .close');
+
+  menuToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+    openIcon.style.display = navMenu.classList.contains('active') ? 'none' : 'block';
+    closeIcon.style.display = navMenu.classList.contains('active') ? 'block' : 'none';
+  });
+</script>
+
+</body>
+</html>
